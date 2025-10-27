@@ -1,0 +1,64 @@
+@host = http://localhost:5281
+
+### Criar canal
+
+POST {{host}}/api/v1/channels
+Content-Type: application/json
+
+{
+    "name": "Canal 1"
+}
+
+### Listar canais
+
+GET {{host}}/api/v1/channels
+Accept: application/json
+
+
+### Criar comentário
+
+POST {{host}}/api/v1/comments
+Content-Type: application/json
+
+{
+    "description": "Comentário 1"
+}
+
+### Listar comentários
+
+GET {{host}}/api/v1/comments
+Accept: application/json
+
+
+### Criar usuário
+
+POST {{host}}/api/v1/users
+Content-Type: application/json
+
+{
+    "name": "Usuário 1"
+}
+
+### Listar usuários
+
+GET {{host}}/api/v1/users
+Accept: application/json
+
+### Criar video
+
+POST {{host}}/api/v1/videos
+Content-Type: application/json
+
+{
+    "title": "Video 1",
+    "description": "Video descrição 1",
+    "runtime": 1000,
+    "channel": {
+        "name": "Canal 1"
+    }
+}
+
+### Listar videos
+
+GET {{host}}/api/v1/videos
+Accept: application/json
